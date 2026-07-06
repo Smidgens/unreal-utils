@@ -4,4 +4,6 @@
 
 ### Timed Lerp
 
-<img src="/.github/nodes/timed_lerp.jpg" width="100%"/>
+Lerps from 0-1 over given duration. Calls Tick handler every frame.
+
+<img src="/.github/nodes/timed_lerp.jpg" width="50%"/>
