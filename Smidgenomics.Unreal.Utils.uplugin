@@ -1,0 +1,23 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 0,
+	"VersionName": "0.1",
+	"FriendlyName": "Smidgenomics.Unreal.Utils",
+	"Description": "Misc. utils for Unreal",
+	"Category": "Other",
+	"CreatedBy": "Unnar Krist",
+	"CreatedByURL": "https://github.com/Smidgens",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SMUtils",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
